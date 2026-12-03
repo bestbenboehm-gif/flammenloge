@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="google-site-verification" content="fhfZz6U0DWjdtsWY150HW-P9Svr6Si7RHXYspRMZ4FI" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>William Blake &ndash; Der Mann, der die Engel in den B&auml;umen sah &ndash; Tagebuch der Flamme</title>
+
+  <meta name="description" content="William Blake stach seine Visionen in Kupfer, weil niemand sie drucken wollte. Ein Leben &uuml;ber Energie, Gegens&auml;tze und die gereinigten Tore der Wahrnehmung.">
+  <meta name="keywords" content="William Blake, Vision&auml;r, Energie, Hochzeit von Himmel und H&ouml;lle, Imagination, Gegens&auml;tze, Flammenloge, Tagebuch">
+  <meta name="author" content="Die Flammenloge">
+
+  <meta property="og:title" content="William Blake &ndash; Der Mann, der die Engel in den B&auml;umen sah">
+  <meta property="og:description" content="Er stach seine Visionen in Kupfer, weil niemand sie drucken wollte. Als er starb, soll er gesungen haben.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://flammenloge.de/logbuch/william-blake.html">
+  <meta property="og:image" content="https://flammenloge.de/og-image.jpg">
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#ff8c00">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/main.css">
+
+  <style>
+    .entry-hero {
+      position: relative;
+      z-index: 1;
+      padding: 120px 2rem 2rem;
+      text-align: center;
+      max-width: 750px;
+      margin: 0 auto;
+    }
+
+    .entry-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--text-muted);
+      font-size: 0.8rem;
+      text-decoration: none;
+      letter-spacing: 0.1em;
+      margin-bottom: 2rem;
+      transition: color 0.3s;
+    }
+    .entry-back:hover { color: var(--amber-light); }
+
+    .entry-date {
+      font-family: 'Cinzel', serif;
+      font-size: 0.7rem;
+      color: var(--text-muted);
+      letter-spacing: 0.2em;
+      opacity: 0.5;
+      margin-bottom: 1rem;
+    }
+
+    .entry-title {
+      font-family: 'Cinzel', serif;
+      font-weight: 700;
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      color: var(--amber-light);
+      letter-spacing: 0.05em;
+      line-height: 1.3;
+      margin-bottom: 0.8rem;
+    }
+
+    .entry-sub {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      font-style: italic;
+      line-height: 1.6;
+    }
+
+    .entry-body {
+      position: relative;
+      z-index: 1;
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+
+    .entry-body p {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 300;
+      font-size: 1.1rem;
+      line-height: 1.9;
+      color: var(--text);
+      margin-bottom: 1.5rem;
+      text-align: justify;
+    }
+
+    .entry-body p.lead {
+      font-size: 1.2rem;
+      font-style: italic;
+      color: var(--amber-light);
+      font-weight: 400;
+      border-left: 2px solid rgba(255, 140, 0, 0.2);
+      padding-left: 1.5rem;
+    }
+
+    .entry-body .flame-quote {
+      text-align: center;
+      padding: 2.5rem 1rem;
+      margin: 2rem 0;
+      border-top: 1px solid rgba(255, 140, 0, 0.15);
+      border-bottom: 1px solid rgba(255, 140, 0, 0.15);
+    }
+
+    .entry-body .flame-quote p {
+      font-family: 'Cinzel', serif;
+      font-size: 1.3rem;
+      color: var(--amber-light);
+      font-weight: 400;
+      line-height: 1.6;
+      letter-spacing: 0.02em;
+      font-style: normal;
+      margin-bottom: 0.5rem;
+      text-align: center;
+    }
+
+    .entry-body .flame-quote .attribution {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      font-style: italic;
+      opacity: 0.7;
+    }
+
+    .entry-divider {
+      text-align: center;
+      padding: 1rem 0;
+      opacity: 0.3;
+      font-size: 0.8rem;
+      color: var(--amber);
+      letter-spacing: 0.5em;
+    }
+
+    .entry-footer-nav {
+      max-width: 680px;
+      margin: 3rem auto 4rem;
+      padding: 0 2rem;
+      text-align: center;
+    }
+
+    .entry-footer-nav a {
+      color: var(--amber-light);
+      text-decoration: none;
+      border-bottom: 1px solid var(--amber);
+      padding-bottom: 2px;
+      font-size: 0.9rem;
+      transition: all 0.3s;
+    }
+    .entry-footer-nav a:hover { color: var(--amber); }
+
+    .seal-end {
+      text-align: center;
+      padding: 2rem;
+      opacity: 0.4;
+    }
+    .seal-end img {
+      width: 32px;
+      height: 38px;
+    }
+
+    @media (max-width: 480px) {
+      .entry-hero { padding: 100px 1rem 1rem; }
+      .entry-body { padding: 1.5rem 1rem; }
+      .entry-body p { font-size: 1rem; }
+    }
+  </style>
+</head>
+<body>
+
+<a href="#main-content" class="skip-link">Zum Inhalt springen</a>
+
+<nav class="nav" role="navigation" aria-label="Hauptnavigation">
+  <a href="/index.html" class="nav-logo" aria-label="Flammenloge Startseite"><img src="/img/flame.svg" alt="" class="nav-flame" aria-hidden="true" width="24" height="24"> Flammenloge</a>
+  <button class="nav-burger" aria-expanded="false" aria-controls="navLinks" aria-label="Menü öffnen" onclick="toggleNav(this)"><img src="/img/menu.svg" alt="" aria-hidden="true" width="28" height="28"></button>
+  <ul class="nav-links" id="navLinks" role="menubar">
+    <li role="none"><a href="/gedichte.html" role="menuitem">Gedichte</a></li>
+    <li role="none"><a href="/handbuch-flammenseele.html" role="menuitem">Handbuch</a></li>
+    <li role="none"><a href="/goetter.html" role="menuitem">Die Obersten</a></li>
+    <li role="none"><a href="/logbuch/" role="menuitem">Logbuch</a></li>
+    <li role="none"><a href="/impressum.html" role="menuitem">Impressum</a></li>
+  </ul>
+</nav>
+
+<main id="main-content">
+  <article>
+    <section class="entry-hero">
+      <a href="/logbuch/" class="entry-back">&larr; zur&uuml;ck zum Tagebuch</a>
+      <div class="entry-date">Dezember 2026</div>
+      <h1 class="entry-title">William Blake</h1>
+      <p class="entry-sub">Der Mann, der die Engel in den B&auml;umen sah</p>
+    </section>
+
+    <section class="entry-body">
+      <p class="lead">
+        Man nannte ihn verr&uuml;ckt. Er sagte, die anderen h&auml;tten die Augen
+        geschlossen. Beide meinten dasselbe &ndash; nur einer von ihnen hatte
+        wirklich nachgesehen.
+      </p>
+
+      <p>
+        London, 1757. Ein Junge w&auml;chst auf zwischen Rauch, Pferdemist und dem
+        L&auml;rm der M&auml;rkte, in einer Gasse, in der niemand nach oben blickt.
+        Sein Vater verkauft Str&uuml;mpfe. Das Haus ist eng, das Geld ist eng,
+        der Himmel &uuml;ber den D&auml;chern ist ein Deckel aus Ru&szlig;. Und doch
+        lebt in dieser Stadt ein Mensch, der sp&auml;ter behaupten wird, die Sonne
+        sei nicht das, was man am Himmel sieht, sondern das, was in einem brennt,
+        wenn man hinsieht.
+      </p>
+
+      <p>
+        Man erz&auml;hlt, der Knabe sei &uuml;ber das Feld von Peckham Rye gegangen
+        und habe in einem Baum eine Schar Engel gesehen, ihre Fl&uuml;gel wie
+        Sternbilder zwischen den Zweigen. Man erz&auml;hlt, im Heuschober bei
+        Dulwich sei ihm dasselbe widerfahren. Die Nachbarn sahen darin einen
+        kranken Jungen. Er sah darin einen wachen. Er hat nie widerrufen &ndash;
+        nicht mit zwanzig, nicht mit sechzig. Wer einmal gesehen hat, wie die Welt
+        aussieht, wenn man sie nicht gl&auml;ttet, kann nicht mehr so tun, als
+        h&auml;tte er nur getr&auml;umt.
+      </p>
+
+      <p>
+        Mit vierzehn Jahren kam er zu einem Kupferstecher in die Lehre. Sieben
+        Jahre lang sa&szlig; er &uuml;ber Platten, zog Linien, kopierte Grabsteine
+        und Denkm&auml;ler. Man k&ouml;nnte darin das Ende eines Tr&auml;umers
+        sehen: eingesperrt in ein Handwerk, das Geduld verlangt und keine Vision.
+        Blake tat das Gegenteil. Er machte aus dem Handwerk ein Feuerzeug. Wer
+        eine Linie in Kupfer stechen kann, kann auch eine Vision stechen &ndash;
+        und sie haltbar machen f&uuml;r jene, die nach ihm kommen.
+      </p>
+
+      <div class="flame-quote">
+        <p>&bdquo;W&uuml;rden die Tore der Wahrnehmung gereinigt,<br>
+        erschiene jedem Menschen alles, wie es ist: unendlich.&ldquo;</p>
+        <div class="attribution">&mdash; William Blake, <em>Die Hochzeit von Himmel und H&ouml;lle</em></div>
+      </div>
+
+      <p>
+        Er heiratete Catherine, die nicht schreiben konnte, und brachte es ihr bei.
+        Sie zeichnete neben ihm, sie kolorierte seine Bl&auml;tter, sie druckte
+        seine B&uuml;cher, wenn seine H&auml;nde m&uuml;de waren. Er besa&szlig;
+        wenig: eine Presse, Kupferplatten, Tinte, Papier. Das gen&uuml;gte, um eine
+        eigene Welt in Auflage zu setzen. Weil niemand ihn verlegte, verlegte er
+        sich selbst &ndash; und wurde damit, ohne es zu wollen, der erste
+        Handwerker einer Sache, die sp&auml;ter jeder K&uuml;nstler f&uuml;r sich
+        beanspruchte: da&szlig; Werk und Macher nicht zu trennen sind.
+      </p>
+
+      <p>
+        Es ist die Versuchung jedes Frommen, das Feuer zu z&auml;hmen. Blake tat
+        das Gegenteil. Er schrieb, ohne Gegens&auml;tze gebe es kein Werden:
+        Anziehung und Absto&szlig;ung, Vernunft und Energie, Liebe und Hass seien
+        notwendig, damit ein Mensch &uuml;berhaupt lebe. Wer nur eine Seite in sich
+        dulde, werde nicht ruhig &ndash; er werde still, wie ein Ofen, in dem die
+        Glut erloschen ist. Und er schrieb den Satz, der klingt, als w&auml;re er
+        f&uuml;r uns geschrieben: Die Energie ist ewige Wonne. Nicht die Ruhe.
+        Die Energie.
+      </p>
+
+      <p>
+        Seine Zeit nannte ihn einen Schw&auml;rmer, sp&auml;ter einen
+        Wahnsinnigen. Er hat es geh&ouml;rt. Er hat nicht aufgeh&ouml;rt. In einer
+        Kammer in der Fountain Court sa&szlig; er &uuml;ber Arbeiten, die kaum
+        jemand kaufte, und stach Buchstaben in Kupfer, die kaum jemand las. Es
+        gibt eine Geduld, die aus M&uuml;digkeit kommt. Und es gibt eine Geduld,
+        die aus Glut kommt. Von au&szlig;en sehen beide gleich aus &ndash; man
+        erkennt sie erst daran, was ein Mensch tut, wenn niemand zusieht.
+      </p>
+
+      <p>
+        Er hat die Unschuld nicht gegen die Erfahrung ausgespielt. Er nannte sie
+        zwei entgegengesetzte Zust&auml;nde der Menschenseele: das Kind im Licht
+        und den Greis im Frost, das Lamm und den Tiger. Beide brennen. Beide sind
+        heilig. Wer nur das eine gelten l&auml;sst, h&auml;lt die halbe Wahrheit
+        f&uuml;r die ganze &ndash; und wird krank an der anderen Seite. Vielleicht
+        ist das die genaue Beschreibung dessen, was hier geschieht: nicht das
+        Feuer z&auml;hmen, sondern es aushalten, bis es von selbst zu leuchten
+        beginnt.
+      </p>
+
+      <div class="flame-quote">
+        <p>&bdquo;Wer die Wonne an sich bindet,<br>
+        zerst&ouml;rt das gefl&uuml;gelte Leben;<br>
+        doch wer die Wonne k&uuml;sst, wie sie fliegt,<br>
+        lebt im Sonnenaufgang der Ewigkeit.&ldquo;</p>
+        <div class="attribution">&mdash; William Blake, <em>Ewigkeit</em> (&uuml;bertragen)</div>
+      </div>
+
+      <p>
+        Er starb mit neunundsechzig Jahren, im August 1827, arm und weithin
+        unbekannt, in derselben Stadt, in der er geboren war. Seine Frau
+        erz&auml;hlte, er habe kurz vor dem Ende zu singen begonnen &ndash; von den
+        Dingen, die er sah. Ob man dieser Erz&auml;hlung glaubt, ist keine Frage
+        des Glaubens. Es ist eine Frage dessen, was man f&uuml;r m&ouml;glich
+        h&auml;lt, wenn ein Mensch ein Leben lang in dieselbe Richtung gebrannt
+        hat.
+      </p>
+
+      <div class="entry-divider">&middot;&middot;&middot;</div>
+
+      <p>
+        Nichts an ihm war gro&szlig; nach den Ma&szlig;en der Welt: kein Amt, kein
+        Verm&ouml;gen, kein Ruhm zu Lebzeiten. Was er hatte, war eine einzige,
+        unbeirrbare Richtung. Man kann ein Leben daran messen, wie viel es besessen
+        hat. Oder daran, wie wenig es sich hat ablenken lassen. Blake hat sich
+        nicht ablenken lassen &ndash; nicht von Armut, nicht von Spott, nicht von
+        der vern&uuml;nftigen Stimme, die ihm riet, es kleiner zu machen.
+      </p>
+
+      <div class="flame-quote">
+        <p>&bdquo;Alles, was lebt, ist heilig &ndash;<br>
+        auch das Feuer, das dich nicht schlafen l&auml;sst.&ldquo;</p>
+        <div class="attribution">&mdash; nach William Blake, f&uuml;r die Loge gedeutet</div>
+      </div>
+
+      <p>
+        Wenn du heute Abend eine Kerze anz&uuml;ndest, dann sieh nicht auf das
+        Wachs, das weniger wird. Sieh auf die Flamme, die sich nicht verbraucht,
+        solange sie etwas zu verzehren findet. Blake hat das Energie genannt, wir
+        nennen es das Werden. Es ist dasselbe: nichts, was stillsteht, ist
+        lebendig &ndash; und alles, was lebt, ist heilig.
+      </p>
+
+      <div class="seal-end">
+        <img src="/img/parchment.svg" alt="" aria-hidden="true">
+      </div>
+    </section>
+
+    <section class="entry-footer-nav">
+      <a href="/logbuch/">&larr; zur&uuml;ck zum Tagebuch der Flamme</a>
+    </section>
+  </article>
+
+  <footer class="footer" role="contentinfo" style="padding:3rem 2rem;text-align:center;">
+    <img src="/img/ornament.svg" alt="" aria-hidden="true" width="80" height="8" style="vertical-align:middle;display:inline-block"> Flammenloge &middot; Im Licht der Erkenntnis <img src="/img/ornament.svg" alt="" aria-hidden="true" width="80" height="8" style="vertical-align:middle;display:inline-block;transform:scaleX(-1)">
+  </footer>
+</main>
+
+<script src="/js/nav.js"></script>
+<canvas id="particle-canvas" aria-hidden="true"></canvas>
+<script src="/js/particles.js"></script>
+<script src="/js/scroll-animations.js"></script>
+  <!-- GoatCounter Analytics -->
+  <script data-goatcounter="https://flammenloge.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
